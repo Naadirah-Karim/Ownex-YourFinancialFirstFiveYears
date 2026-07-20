@@ -36,7 +36,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <Link to={authStatus === "authed" ? "/dashboard" : "/"} className="logo">
-        <img src={`${import.meta.env.BASE_URL}Icons/logo.png`}alt="Ownex Logo" className="logo-img" />
+        <img src={`${import.meta.env.BASE_URL}Icons/logo.png`} alt="Ownex Logo" className="logo-img" />
         <span className="logo-text">OWNEX</span>
       </Link>
 
