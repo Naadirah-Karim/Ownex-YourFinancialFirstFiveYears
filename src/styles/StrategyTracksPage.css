@@ -1,0 +1,346 @@
+.tracks-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Track Selector */
+.track-selector {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.track-card {
+  background: var(--bg-card2);
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  padding: 20px;
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.15s;
+  position: relative;
+}
+
+.track-card:hover {
+  transform: translateY(-2px);
+}
+
+.track-card.selected {
+  background: rgba(255,255,255,0.04);
+}
+
+.track-header {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.track-persona {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-family: var(--font-ui);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.track-priority {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.active-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #06903f7e;
+  border: 1px solid #0872347e;
+  color: var(--success);
+  font-size: 0.65rem;
+  font-family: var(--font-ui);
+  padding: 2px 8px;
+  border-radius: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.active-track-progress {
+  margin-top: 12px;
+}
+
+.progress-label {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-family: var(--font-ui);
+  display: block;
+  margin-top: 4px;
+}
+
+/* Detail View */
+.track-detail {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 24px;
+  align-items: start;
+}
+
+.detail-main {
+  background: var(--bg-card2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+}
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.detail-header h2 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+
+
+/* Rationale */
+.track-rationale {
+  background: rgba(255,255,255,0.03);
+  border-left: 3px solid rgba(255,255,255,0.1);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 16px 20px;
+  margin-bottom: 28px;
+}
+
+.track-rationale h3 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  font-family: var(--font-ui);
+  margin-bottom: 8px;
+}
+
+.track-rationale p {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* Milestone Timeline */
+.milestones {
+  margin-bottom: 24px;
+}
+
+.milestones-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.milestones-header h3 {
+  font-size: 0.9rem;
+  font-family: var(--font-ui);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.milestone-hint {
+  font-size: 0.68rem;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+}
+
+.milestone-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.milestone-row {
+  display: flex;
+  gap: 16px;
+  padding-bottom: 4px;
+}
+
+.milestone-spine {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 30px;
+}
+
+.milestone-node {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+  color: white;
+  font-weight: 700;
+}
+
+.milestone-node:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 0 4px rgba(255,255,255,0.08);
+}
+
+.milestone-line {
+  width: 2px;
+  flex: 1;
+  min-height: 20px;
+  margin: 4px 0;
+  border-radius: 2px;
+}
+
+.milestone-content {
+  flex: 1;
+  padding-bottom: 24px;
+}
+
+.milestone-year-tag {
+  display: inline-block;
+  font-family: var(--font-ui);
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+.milestone-text {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.milestone-detail {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.milestone-warning {
+  font-size: 0.75rem;
+  color: var(--accent4);
+  background: rgba(151,14,51,0.1);
+  border-radius: 4px;
+  padding: 4px 8px;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.milestone-status-badge {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  color: #cd7604bb;
+  background: #b8b8b879;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 2px 8px;
+  border-radius: 8px;
+}
+
+/* Trade-offs */
+.tradeoffs {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  line-height: 1.6;
+}
+
+.tradeoffs strong {
+  color: var(--text-secondary);
+}
+
+/* Sidebar */
+.detail-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sidebar-progress-card h3 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  margin-bottom: 8px;
+}
+
+.track-progress-number {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.sidebar-hint {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+.nudge-sample {
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  background: rgba(255,255,255,0.03);
+  border-left: 3px solid;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Tablet 834px Media Queries */
+@media (max-width: 834px) {
+  .track-selector {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  /* Third track card full width */
+  .track-card:nth-child(3) { 
+    grid-column: 1 / -1; 
+  }
+
+  .track-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-sidebar { 
+    order: -1; 
+  }
+  
+  .milestones-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}

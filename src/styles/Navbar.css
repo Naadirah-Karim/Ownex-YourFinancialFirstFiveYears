@@ -1,0 +1,231 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: rgb(19, 19, 19);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  height: 65px;
+  gap: 4px;
+  position: relative; 
+}
+
+.nav-links {
+  display: flex;
+  gap: 2px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 16px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.logo-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px; 
+}
+
+.logo-text {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--purple);
+  letter-spacing: 3px;
+}
+
+.logo-tagline {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-left: 4px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2px;
+  margin-left: 24px;
+}
+
+.nav-link {
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--text-muted);
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  background: rgba(255,255,255,0.06);
+  color: var(--pink);
+}
+
+.nav-link.active {
+  color: var(--purple);
+  background: rgba(184,192,249,0.1);
+}
+
+.nav-spacer {
+  flex: 1;
+}
+
+.login-btn {
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--purple);
+  border: 1px solid var(--accent1);
+  border-radius: 6px;
+  padding: 6px 14px;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.login-btn:hover {
+  background: rgba(184,192,249,0.1);
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent1), var(--accent4));
+  border: none;
+  color: #fff;
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+  letter-spacing: 0.5px;
+}
+
+.avatar:hover {
+  opacity: 0.85;
+}
+
+.profile-menu {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  background: var(--bg-card2);
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  min-width: 220px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.45);
+  overflow: hidden;
+  z-index: 300;
+  animation: dropdownFade 0.15s ease;
+}
+
+
+@keyframes dropdownFade {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.dropdown-header {
+  padding: 14px 16px 12px;
+}
+
+.dropdown-name {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 2px;
+}
+
+.dropdown-role {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.dropdown-track {
+  font-size: 0.7rem;
+  font-family: var(--font-ui);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--accent2);
+  background: rgba(184,192,249,0.1);
+  border-radius: 4px;
+  padding: 2px 7px;
+  display: inline-block;
+}
+
+.dropdown-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 11px 16px;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background 0.15s;
+  letter-spacing: 0.2px;
+}
+
+.dropdown-item:hover {
+  background: var(--purple);
+  color: var(--text-secondary);
+}
+
+.dropdown-item.danger {
+  color: var(--accent4);
+}
+
+.dropdown-item.danger:hover {
+  background: var(--rose);
+  color: var(--accent4);
+}
+
+/* Tablet 834px Media Queries */
+@media (max-width: 834px) {
+  .navbar {
+    padding: 0 16px;
+    height: 58px;
+  }
+
+  .nav-links {
+    position: static;
+    transform: none;
+    gap: 0;
+  }
+
+  .nav-link {
+    font-size: 10px;
+    padding: 5px 8px;
+    letter-spacing: 0.4px;
+  }
+
+  .logo-text { 
+    font-size: 14px; 
+    letter-spacing: 2px; 
+  }
+}
