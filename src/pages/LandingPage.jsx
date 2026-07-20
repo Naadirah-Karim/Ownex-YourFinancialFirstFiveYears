@@ -47,7 +47,7 @@ function LandingPage() {
   return (
     <div className="landing">
       <div className="hero" ref={heroRef}>
-        <img src="/logo.png" alt="Ownex Logo" className="logo-icon" />
+        <img src={`${import.meta.env.BASE_URL}Icons/logo.png`}alt="Ownex Logo" className="logo-icon" />
         <h1>OWNEX</h1>
         <p className="tagline">Open Your Way and Own Your Future</p>
         <p className="subtitle">
